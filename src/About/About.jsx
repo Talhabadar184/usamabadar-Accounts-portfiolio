@@ -22,7 +22,7 @@ I am recognized for my analytical mindset, leadership capabilities, and ability 
 </p>
 
 <a
-  href="/UsamaBadar.pdf"
+  href="/Usama_Badar_Resume.pdf"
   download
   className="mt-4 inline-block px-5 py-2 border border-blue-700 text-blue-700 transition-all duration-300 hover:text-lg hover:bg-blue-800 hover:text-white  rounded"
 >
@@ -52,28 +52,35 @@ I am recognized for my analytical mindset, leadership capabilities, and ability 
             <div>
               <h4 className="flex items-center gap-2 text-lg font-medium">
                 
-              International Financial Reporting Standards
+              Financial Reporting & IFRS
 
               </h4>
-              <p className="text-sm text-gray-600">Financial Statements Preparation, Financial Modeling and Forecasting, Due Diligence and Business Insights.</p>
+              <p className="text-sm text-gray-600">Financial statements preparation, IFRS 15 (revenue recognition), IFRS 16 (leases), IFRS 9 (expected credit losses), fixed asset management, inventory valuation..</p>
             </div>
             <div>
               <h4 className="flex items-center gap-2 text-lg font-medium">
-             Month end and year end closing
+             Month-End & Year-End Close
               </h4>
-              <p className="text-sm text-gray-600">General ledger management, Budgeting and forecasting, Financial Planning & Analysing (FP&A)</p>
+              <p className="text-sm text-gray-600">General ledger management, month-end and year-end close, bank, POS and e-commerce reconciliations, financial planning & analysis (FP&A).</p>
             </div>
             <div>
               <h4 className="flex items-center gap-2 text-lg font-medium">
-             Working capital management
+             Budgeting, Forecasting & Working Capital
+
               </h4>
-              <p className="text-sm text-gray-600">Fixed asset management, inventory valuation, revenue recognition (IFRS 15), lease accounting (IFRS 16) and expected credit loss (IFRS 9)</p>
+              <p className="text-sm text-gray-600">Budgeting and forecasting, variance analysis, cash flow planning, treasury operations, working capital management.</p>
             </div>
             <div>
               <h4 className="flex items-center gap-2 text-lg font-medium">
-              Data Analytics and Management
+              Accounts Payable & Receivable
               </h4>
-              <p className="text-sm text-gray-600">Power BI, MS office, Oracle, Team leadership and Effective Communication.</p>
+              <p className="text-sm text-gray-600">Full procure-to-pay (P2P) cycle, vendor management, collections, payment execution for CAPEX and operational expenditure.</p>
+            </div>
+             <div>
+              <h4 className="flex items-center gap-2 text-lg font-medium">
+              Systems & ERP 
+              </h4>
+              <p className="text-sm text-gray-600">Odoo ERP (implementation, customisations and go-live), SAP, Oracle, QuickBooks, Xero, Power BI, MS Office.</p>
             </div>
           </div>
         </div>
