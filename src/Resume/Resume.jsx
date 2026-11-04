@@ -220,8 +220,8 @@
 // export default Resume;
 import React from "react";
 import riazahmad from "../assets/Resume/Riaz.jpeg";
-import mehmood from "../assets/Resume/MG.jpeg"
-import ndf from "../assets/Resume/ndf.png"
+import mehmood from "../assets/Resume/MG.jpeg";
+import ndf from "../assets/Resume/ndf.svg"
 
 // const skills = [
 //   { name: "International Financial Reporting Standards", level: "95%" },
@@ -337,8 +337,8 @@ const education = [
   // { date: "2019 – 2021", role: "CAF – CA Intermediate", desc: "Institute of Chartered Accountants of Pakistan. Completed Certificate in Accounting and Finance in 2.5 years and commenced CA Articleship at Nexia International." },
   { date: "2019 – Ongoing", role: "ACCA (Part Qualified / Finalist)", desc: "Association of Certified Chartered Accountants. Granted exemption from 8 papers based on CA Pakistan qualifications." },
   { date: "(BSAF - 2026)", role: "Bachelor of Science in Accounting & Finance", desc: "Completing my bachelor's degree in Accounting & Finance from Lahore Leads University, Pakistan." },
-  { date: "2017 – 2018", role: "Senior High School (Grade 11–12)", desc: "Punjab Board of Intermediate and Secondary Education. Achieved 78% in board examinations while actively participating in table tennis and football." },
-  { date: "2015 – 2016", role: "High School (Grade 9–10)", desc: "Punjab Board of Intermediate and Secondary Education. Ranked top 3 in class throughout schooling, achieving 85% in board examinations." },
+  { date: "2017 – 2018", role: "Senior High School (Grade 11–12)", desc: " " },
+  { date: "2015 – 2016", role: "High School (Grade 9–10)", desc: " " },
 ];
 
 const Entry = ({ date, role,logo, children, isLast }) => (
@@ -347,7 +347,7 @@ const Entry = ({ date, role,logo, children, isLast }) => (
           <p className="text-blue-700 text-sm font-medium mt-0.5">{role}</p>
 
       <p className="text-blue-700 text-sm font-medium">{date}</p>
-              <img src={logo}  className="w-42 h-26 object-fill mt-7" />
+              <img src={logo}  className="w-42 h-24 object-cover rounded-full mt-7" />
 
     </div>
     <div className="text-sm text-gray-600 leading-relaxed mt-1 sm:mt-0">{children}</div>
