@@ -162,7 +162,7 @@ function Home() {
           data-aos="fade-up"
           className="mt-2 text-lg font-serif md:text-3xl font-bold text-grey-500 transition-opacity duration-1000 delay-1000 ease-in-out"
         >
-          CA - FINALIST (20/21) | ACA (ICAE) - FINALIST (13/14)
+          CA - FINALIST (20/21) | ACA (ICAEW) - FINALIST (13/14)
         </h1>
 
         <h1
