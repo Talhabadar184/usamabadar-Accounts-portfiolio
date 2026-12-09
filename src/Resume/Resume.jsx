@@ -333,12 +333,12 @@ const experience = [
 ];
 
 const education = [
-  { date: "2019 – 2026", role: "CA  - ICAP (Part Qualified / Finalist)", desc: "CA Finalist at Institute of Chartered Accountants of Pakistan (ICAP) with 1 paper remaining." },
+  { date: "2026", role: "CA  - ICAP (Part Qualified / Finalist)", desc: "CA Finalist at Institute of Chartered Accountants of Pakistan (ICAP) with 1 paper remaining." },
   // { date: "2019 – 2021", role: "CAF – CA Intermediate", desc: "Institute of Chartered Accountants of Pakistan. Completed Certificate in Accounting and Finance in 2.5 years and commenced CA Articleship at Nexia International." },
-  { date: "ACA (ICAEW) Finalist 2027", role: "ACCA (Part Qualified / Finalist)", desc: "1 exam remaining for the ACA qualification from Institute of Chareted Accountants in England and Wales (ICAEW)." },
+  { date: " 2027", role: "ACA (ICAEW) Finalist)", desc: "1 exam remaining for the ACA qualification from Institute of Chareted Accountants in England and Wales (ICAEW)." },
   { date: "(BSAF - 2026)", role: "Bachelor of Science in Accounting & Finance", desc: "Completing my bachelor's degree in Accounting & Finance from Lahore Leads University, Pakistan." },
   { date: "2017 – 2018", role: "Senior High School (Grade 11–12)", desc: " " },
-  { date: "2015 – 2016", role: "High School (Grade 9–10)", desc: " " },
+  { date: "2015 – 2016", role: "High School (Grade 9–1  0)", desc: " " },
 ];
 
 const Entry = ({ date, role,logo, children, isLast }) => (
